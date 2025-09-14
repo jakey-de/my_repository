@@ -1,0 +1,506 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#Balanço{
+    display: grid;
+    opacity: 65%;
+    height: 500px;
+    width: 800px;
+}
+
+nav{
+    background-color: white;
+    border-top: 1px solid;
+    border-bottom: 1px solid;
+}
+
+nav ul{
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+}
+
+nav li{
+    height: 50px;
+}
+
+nav a{
+    height: 100%;
+    padding: 0 30px;
+    text-decoration: none;
+    display: flex;  
+    align-items: center;
+    color: black;
+}
+
+nav a:hover{
+    background-color: #F0F0F0;
+}
+
+nav li:first-child{
+    margin-right: auto;
+}
+
+.sidebar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 999;
+    background-color: white;
+    box-shadow: -10px 0  10px rgba(0, 0, 0,0.1);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.sidebar li{
+    width: 100%;
+}
+
+.sidebar a{
+    width: 100%;
+}
+
+#al{
+    position: relative;
+    left: -1160px;
+}
+
+h1{
+    font-family: Literata;
+    font-size: 75px;
+    font-weight: 200;
+    margin-left: 25px;
+}
+
+#box1{
+    width: 1000px;
+    height: 600px;
+    background-color: rgb(105, 130, 104);
+    float: left;
+}
+
+
+p{
+    color: white;
+    font-family: Literata;
+    font-size: 35px;
+    font-weight: 100;
+    margin-left: 50px;
+}
+
+.box2{
+    border: 2px solid;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    width: 19%;
+    height: 350px;
+    position: relative;
+    right: -40px;
+    top: -90px;
+    
+
+}
+
+.box-header{
+    background-color: rgb(107, 107, 107);
+    position: relative;
+    top: -10px;
+
+}
+
+#te1{
+    color: white;
+    font-family: Literata;
+    font-size: 40px;
+    font-weight: 100;
+    position: relative;
+    right: -28px;    
+}
+
+#li{
+    font-size: 12px;
+    font-weight: 100;
+}
+
+#te{
+    color: black;   
+    position: relative;
+    right: 46px;
+    top: -18px;
+}
+
+#linktempo{
+    font-family: Literata;
+    font-size: 15px;
+    position: relative;
+    right: -7px;
+    top: -25px;
+    text-decoration: none
+    
+}
+
+.bi.bi-plus-circle{
+    position: relative;
+    right: -3px;
+    font-size: 0.8em;
+}
+
+#linktempo:visited{
+    color: black;
+}
+
+#linkins{
+    font-family: Literata;
+    font-size: 15px;
+    white-space: nowrap;
+    position: relative;
+    top: -30px;
+    right: -7px;
+    text-decoration: none
+
+}
+
+.bi.bi-arrow-right-circle{
+    position: relative;
+    right: -3px;
+    font-size: 0.8em;
+}
+
+#linkins:visited{
+    color: black;
+}
+
+
+.box3{
+    border: 2px solid;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    width: 19%;
+    height: 350px;
+    position: relative;
+    right: -40px;
+    top: -80px;
+
+}
+
+.box-header2{
+    background-color: rgb(107, 107, 107);
+    position: relative;
+    top: -10px;
+}
+
+#tr1{
+    color: white;
+    font-family: Literata;
+    font-size: 37px;
+    white-space: nowrap;
+    font-weight: 100;
+    position: relative;
+    right: 15px;   
+}
+
+#rep{
+    color: black;
+    font-family: Literata;
+    font-size: 21px;
+    white-space: nowrap;
+    position: relative;
+    right: 45px;
+    top: -17px;
+}
+
+#youtube{
+    font-family: Literata;
+    font-size: 20px;
+    position: relative;
+    right: -20px;
+    top: -30px;
+    text-decoration: none;
+}
+
+#youtube:visited{
+    color: black;
+}
+
+.bi.bi-youtube{
+    color: rgb(0, 0, 0);
+    font-size: 2em;
+    position: relative;
+    right: 15px ;
+}
+
+#Instagram{
+    font-family: Literata;
+    font-size: 20px;
+    position: relative;
+    white-space: nowrap;
+    right: -22.1px;
+    top: -30px;
+    text-decoration: none;
+}
+
+#Instagram:visited{
+    color: black;
+}
+
+.bi.bi-instagram{
+    color: rgb(0, 0, 0);
+    font-size: 1.8em;
+    position: relative;
+    right: 15px;
+}
+
+#tiktok{
+    font-family: Literata;
+    font-size: 20px;
+    position: relative;
+    white-space: nowrap;
+    right: 115px;
+    top: 25px;
+    text-decoration: none;
+}
+
+#tiktok:visited{
+    color: black;
+}
+
+.bi.bi-tiktok{
+    color: rgb(0, 0, 0);
+    font-size: 1.8em;
+    position: relative;
+    right: 15px;
+}
+
+#Facebook{
+    font-family: Literata;
+    font-size: 20px;
+    position: relative;
+    white-space: nowrap;
+    right: -24px;
+    top: 30px;
+    text-decoration: none;
+}
+
+#Facebook:visited{
+    color: black;
+}
+
+.bi.bi-facebook{
+    color: rgb(0, 0, 0);
+    font-size: 1.8em;
+    position: relative;
+    right: 15px;
+}
+
+.backimage{
+    background-color: rgb(126, 226, 226);
+    border: 1px solid;
+    position: relative;
+    left: 210px;
+    width: 450px;
+    height: 350px;
+}
+
+#bih{
+    font-family: Literata;
+    font-size: 40px;
+    font-weight: 100;
+    position: relative;
+    left: 920px;
+    top: -400px;
+}
+
+#bip{
+    color: black;
+    font-family: Literata;
+    font-size: 30px;
+    font-weight: 200;
+    position: relative;
+    left: 820px;
+    top: -400px;
+}
+
+#bbl{
+    background-color: black;
+    border: 2px solid;
+    position: relative;
+    left: 970px;
+    top: -180px;
+    width: 100px;
+    height: 50px;
+}
+
+#bl{
+    font-family: Literata;
+    color: white;
+    position: relative;
+    font-size: 18px;
+    font-weight: 100;
+    text-decoration: none;
+    left: 12px; 
+    top: 11px;
+}
+
+#bl:visited{
+    color: white;
+}
+
+#tc{
+    font-family: Literata;
+    font-size: 45px;
+    font-weight: 200;
+    text-align: center;
+}
+
+.container{
+    display: flex;
+}
+
+.box4{
+    border: 2px solid;
+    width: 25%;
+    height: 700px;  
+}
+
+#tec{
+    font-family: Literata;
+    font-size: 30px;
+    font-weight: 100;
+}
+
+#c1{
+     background-color: #455E2B;
+
+}
+#c2{
+    background-color: #872D2D;
+}
+#c3{
+    background-color: #3A2525;
+}
+#c4{
+    background-color: #346E7E ;
+}
+
+.containerb1{
+
+}
+
+#tci{
+    font-family: Literata;
+    font-size: 45px;
+    font-weight: 200;
+    text-align: center; 
+}
+
+#pc{
+    color: black;
+    text-align: center;
+}
+
+#bbl1{
+    background-color: black;
+    border: 2px solid;
+    position: relative;
+    left: 650px;
+    top: px;
+    width: 100px;
+    height: 50px;
+
+}
+
+
+/* Reset default margins and paddings for all elements */
+
+/* Style for the main FAQ container */
+.faq-container {
+  max-width: 800px; /* Limit the width for better readability */
+  margin: 50px auto; /* Center the container and add vertical spacing */
+  padding: 20px;
+  font-family: 'Arial, sans-serif';
+  color: #333; /* Base text color */
+}
+
+/* Style for the main title */
+.faq-container h1 {
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #2c3e50; /* Dark blue color for the title */
+}
+
+/* Style for each FAQ item */
+.faq-item {
+  border-bottom: 1px solid #ddd; /* Light gray border between items */
+  overflow: hidden; /* Hide overflowing content */
+}
+
+/* Style for the question buttons */
+.faq-question {
+  background-color: #ecf0f1; /* Light gray background */
+  width: 100%;
+  padding: 20px;
+  text-align: left;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  position: relative;
+  transition: background-color 0.3s ease; /* Smooth background transition on hover */
+}
+
+/* Hover effect for question buttons */
+.faq-question:hover {
+  background-color: #d0d7de; /* Slightly darker gray on hover */
+}
+
+/* Style for the arrow icon */
+.faq-question .arrow {
+  position: absolute;
+  right: 20px;
+  transition: transform 0.3s ease; /* Smooth rotation transition */
+}
+
+/* Rotate the arrow when the question is active (expanded) */
+.faq-question.active .arrow {
+  transform: rotate(180deg); /* Rotate arrow 180 degrees */
+}
+
+/* Style for the answer sections */
+.faq-answer {
+  max-height: 0; /* Initially hide the answer */
+  overflow: hidden;
+  transition: max-height 0.3s ease; /* Smooth transition for expanding */
+  background-color: #fff; /* White background for answers */
+}
+
+/* Style for the answer text */
+.faq-answer p {
+  padding: 20px;
+  font-size: 16px;
+  line-height: 1.5; /* Increase line height for better readability */
+  color: #555; /* Slightly lighter text color for answers */
+}
+
+/* Harmonious color palette for the body background */
+body {
+  background-color: #f5f7fa; /* Very light blue-gray background */
+}
+
+
+
+#1234{
+    border: 2px solid;
+}
